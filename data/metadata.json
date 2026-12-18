@@ -1,0 +1,125 @@
+{
+  "frozen_utc": "2026-11-21T13:14:55Z",
+  "yfinance_version": "1.7.0",
+  "period": "10y",
+  "interval": "1d",
+  "datasets": {
+    "Nifty_50": {
+      "ticker": "^NSEI",
+      "raw_csv": "data/raw/Nifty_50_ohlc.csv",
+      "raw_sha256": "59e905154edd5b100e77211e7268c141936beabddb60958914b71c2998901369",
+      "processed_csv": "data/processed/Nifty_50_rv_panel.csv",
+      "processed_sha256": "6eeb96b3e5441639f96a86de1f1793b01a0a23e14d92c3014283ba2d45e3f52c",
+      "raw_rows": 2468,
+      "panel_rows": 2467,
+      "oos_rows_after_750_warmup": 1712,
+      "start_date": "2016-11-22",
+      "end_date": "2026-11-20",
+      "oos_start_date": "2019-12-12",
+      "null_ohlc_count": 0
+    },
+    "SP500": {
+      "ticker": "^GSPC",
+      "raw_csv": "data/raw/SP500_ohlc.csv",
+      "raw_sha256": "86200e02ad32463653de40a67a22ca02a99740f1b28a15a3b68a129adc48440f",
+      "processed_csv": "data/processed/SP500_rv_panel.csv",
+      "processed_sha256": "14fbcb95f74382bc7d320b8718a891a217e630a511ca6344a04075c12f07fada",
+      "raw_rows": 2514,
+      "panel_rows": 2513,
+      "oos_rows_after_750_warmup": 1758,
+      "start_date": "2016-11-22",
+      "end_date": "2026-11-20",
+      "oos_start_date": "2019-11-15",
+      "null_ohlc_count": 0
+    },
+    "Nifty_Bank": {
+      "ticker": "^NSEBANK",
+      "raw_csv": "data/raw/Nifty_Bank_ohlc.csv",
+      "raw_sha256": "720a7e29dde3c581713463dffb35be8034c42967b08943a956311be209443240",
+      "processed_csv": "data/processed/Nifty_Bank_rv_panel.csv",
+      "processed_sha256": "de0ae8f74e7a4477285b45e161b5764bb56d71374bd2d53bf8c83f5e2501d1f8",
+      "raw_rows": 2469,
+      "panel_rows": 2468,
+      "oos_rows_after_750_warmup": 1713,
+      "start_date": "2016-11-22",
+      "end_date": "2026-11-20",
+      "oos_start_date": "2019-12-10",
+      "null_ohlc_count": 0
+    },
+    "Nifty_IT": {
+      "ticker": "^CNXIT",
+      "raw_csv": "data/raw/Nifty_IT_ohlc.csv",
+      "raw_sha256": "aabe9bcba6df167d57dcee28be79f40dd4e925bfd44af8101f94e0639910f34e",
+      "processed_csv": "data/processed/Nifty_IT_rv_panel.csv",
+      "processed_sha256": "838bbbb51596930bd14d1ec8abbfe5a6fa3b1d3c9993c942456a3e482b75d5f3",
+      "raw_rows": 2469,
+      "panel_rows": 2468,
+      "oos_rows_after_750_warmup": 1713,
+      "start_date": "2016-11-22",
+      "end_date": "2026-11-20",
+      "oos_start_date": "2019-12-10",
+      "null_ohlc_count": 0
+    },
+    "Nifty_Auto": {
+      "ticker": "^CNXAUTO",
+      "raw_csv": "data/raw/Nifty_Auto_ohlc.csv",
+      "raw_sha256": "ac936fa74801f1df7fb34b39f228a2b62c65233d8c1b46672ee3edb14143612b",
+      "processed_csv": "data/processed/Nifty_Auto_rv_panel.csv",
+      "processed_sha256": "f15bf1d2ce1464cc90e822f60b38b6b89f9f67f386f44509e08920238eb4f664",
+      "raw_rows": 2454,
+      "panel_rows": 2453,
+      "oos_rows_after_750_warmup": 1698,
+      "start_date": "2016-11-22",
+      "end_date": "2026-11-20",
+      "oos_start_date": "2019-12-10",
+      "null_ohlc_count": 0
+    },
+    "Nifty_Pharma": {
+      "ticker": "^CNXPHARMA",
+      "raw_csv": "data/raw/Nifty_Pharma_ohlc.csv",
+      "raw_sha256": "695873832c09529dcb96dc4da0f7f36eda9e701bce6ea9edaaf1a973a1e5dff4",
+      "processed_csv": "data/processed/Nifty_Pharma_rv_panel.csv",
+      "processed_sha256": "b01d1e5fb48d7bb6a414cbbeccff4e5acaa3078b7dcc437f02641161644f7e47",
+      "raw_rows": 2468,
+      "panel_rows": 2467,
+      "oos_rows_after_750_warmup": 1712,
+      "start_date": "2016-11-22",
+      "end_date": "2026-11-20",
+      "oos_start_date": "2019-12-10",
+      "null_ohlc_count": 0
+    },
+    "Nifty_Metal": {
+      "ticker": "^CNXMETAL",
+      "raw_csv": "data/raw/Nifty_Metal_ohlc.csv",
+      "raw_sha256": "787d80c4bd16176de4986b74546fefe4500e0ffc366a4abb60c40eadac7b8290",
+      "processed_csv": "data/processed/Nifty_Metal_rv_panel.csv",
+      "processed_sha256": "cbe3358eae348e8d8e6d1dbc51c80a085bb3036c431b8ee06e9738772dac8437",
+      "raw_rows": 2454,
+      "panel_rows": 2453,
+      "oos_rows_after_750_warmup": 1698,
+      "start_date": "2016-11-22",
+      "end_date": "2026-11-20",
+      "oos_start_date": "2019-12-10",
+      "null_ohlc_count": 0
+    }
+  },
+  "aligned_panels": {
+    "nse_6index": {
+      "assets": [
+        "Nifty_50",
+        "Nifty_Bank",
+        "Nifty_IT",
+        "Nifty_Auto",
+        "Nifty_Pharma",
+        "Nifty_Metal"
+      ],
+      "rv_csv": "data/processed/nse_6index_rv_aligned.csv",
+      "rv_sha256": "008d18781397ff67959f8fc77e14e650947e3b7593b847c07e543e4874b611db",
+      "ret_csv": "data/processed/nse_6index_ret_aligned.csv",
+      "ret_sha256": "621f09d91c6cb260f664f589b1becdb9579d3ed4bbbbef19a9ff58b42205f4c3",
+      "rows": 2451,
+      "start_date": "2016-11-22",
+      "end_date": "2026-11-20"
+    }
+  }
+}

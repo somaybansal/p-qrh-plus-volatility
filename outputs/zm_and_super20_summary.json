@@ -1,0 +1,430 @@
+{
+  "Nifty_50": {
+    "models_5d": {
+      "1. Same-Loss HAR-RV": {
+        "k": 4,
+        "avg_is_r2": 53.284564502730866,
+        "full_r2": 47.50278720092258,
+        "ex2020_r2": 16.610393887733377,
+        "rmse": 7.377881221350731,
+        "qlike": -2.7817038200007915,
+        "dm_mse_vs_lhar_t": -0.5995763618179479,
+        "dm_mse_vs_lhar_p": 0.5487886047068626,
+        "dm_qlk_vs_lhar_t": -1.0844211465086837,
+        "dm_qlk_vs_lhar_p": 0.27817811189206854
+      },
+      "2. Same-Loss LHAR (Leverage)": {
+        "k": 7,
+        "avg_is_r2": 58.19358546895354,
+        "full_r2": 52.40719043023094,
+        "ex2020_r2": 27.102737575494473,
+        "rmse": 7.02480393958656,
+        "qlike": -2.799565455911355,
+        "dm_mse_vs_lhar_t": 0.0,
+        "dm_mse_vs_lhar_p": 1.0,
+        "dm_qlk_vs_lhar_t": 0.0,
+        "dm_qlk_vs_lhar_p": 1.0
+      },
+      "3. Volterra-Only (No Lev)": {
+        "k": 4,
+        "avg_is_r2": 52.25374957236338,
+        "full_r2": 49.26067916076302,
+        "ex2020_r2": 21.66504310138978,
+        "rmse": 7.253303680708374,
+        "qlike": -2.787234441047138,
+        "dm_mse_vs_lhar_t": -0.3779613800563179,
+        "dm_mse_vs_lhar_p": 0.7054592838073823,
+        "dm_qlk_vs_lhar_t": -0.6780811032290861,
+        "dm_qlk_vs_lhar_p": 0.497720271430405
+      },
+      "4. Z-Kink Ref (2H, Raw Z)": {
+        "k": 8,
+        "avg_is_r2": 61.40359128171833,
+        "full_r2": 57.10932248341396,
+        "ex2020_r2": 23.706886348159706,
+        "rmse": 6.668758483519203,
+        "qlike": -2.8088990143554304,
+        "dm_mse_vs_lhar_t": 0.8862828169889302,
+        "dm_mse_vs_lhar_p": 0.37546514599289194,
+        "dm_qlk_vs_lhar_t": 1.0927292973539864,
+        "dm_qlk_vs_lhar_p": 0.2745126724335101
+      },
+      "5. Z-Kink Fixed + Zm + Floor": {
+        "k": 9,
+        "avg_is_r2": 61.66740621084089,
+        "full_r2": 59.048901365419525,
+        "ex2020_r2": 25.689915351021174,
+        "rmse": 6.51622864564321,
+        "qlike": -2.8151002144101778,
+        "dm_mse_vs_lhar_t": 1.4330131916060982,
+        "dm_mse_vs_lhar_p": 0.15185406747216668,
+        "dm_qlk_vs_lhar_t": 2.0351918974986347,
+        "dm_qlk_vs_lhar_p": 0.041831568016524656
+      },
+      "6. Z-Kink Free Z0 + Zm + Floor": {
+        "k": 10,
+        "avg_is_r2": 62.06974178601279,
+        "full_r2": 59.88392459189467,
+        "ex2020_r2": 25.301229722868957,
+        "rmse": 6.449451117846956,
+        "qlike": -2.814918031160327,
+        "dm_mse_vs_lhar_t": 1.7362618587581926,
+        "dm_mse_vs_lhar_p": 0.0825175439766459,
+        "dm_qlk_vs_lhar_t": 1.8610506536363074,
+        "dm_qlk_vs_lhar_p": 0.06273702383545943
+      },
+      "7. SSVI-Hyp + Zm + Floor": {
+        "k": 9,
+        "avg_is_r2": 61.68685738357001,
+        "full_r2": 58.25408930456707,
+        "ex2020_r2": 25.227234317979708,
+        "rmse": 6.579160872525114,
+        "qlike": -2.8151527528604454,
+        "dm_mse_vs_lhar_t": 1.1103516718562332,
+        "dm_mse_vs_lhar_p": 0.2668475149188674,
+        "dm_qlk_vs_lhar_t": 1.9532982856199277,
+        "dm_qlk_vs_lhar_p": 0.05078426053137197
+      },
+      "8. Super-Param Volterra (k=20)": {
+        "k": 20,
+        "avg_is_r2": 63.40998782448215,
+        "full_r2": 58.08010086468024,
+        "ex2020_r2": 24.29106292732107,
+        "rmse": 6.592856916989097,
+        "qlike": -2.8050196824116194,
+        "dm_mse_vs_lhar_t": 1.1432299227105893,
+        "dm_mse_vs_lhar_p": 0.252943141688617,
+        "dm_qlk_vs_lhar_t": 0.7015143562756366,
+        "dm_qlk_vs_lhar_p": 0.4829820784819643
+      }
+    },
+    "var_1d": {
+      "1. Same-Loss HAR-RV": {
+        "gaussian": {
+          "breaches": 36,
+          "rate_pct": 2.102803738317757,
+          "kupiec_p": 6.446821467966632e-05,
+          "christoffersen_p": 0.0003411032557909735
+        },
+        "fhs": {
+          "breaches": 27,
+          "rate_pct": 1.5771028037383177,
+          "kupiec_p": 0.02686387105948728,
+          "christoffersen_p": 0.08631349337346404
+        }
+      },
+      "2. Same-Loss LHAR (Leverage)": {
+        "gaussian": {
+          "breaches": 41,
+          "rate_pct": 2.394859813084112,
+          "kupiec_p": 8.725379273583108e-07,
+          "christoffersen_p": 5.585499009871726e-06
+        },
+        "fhs": {
+          "breaches": 24,
+          "rate_pct": 1.4018691588785046,
+          "kupiec_p": 0.11510627540942481,
+          "christoffersen_p": 0.28899730890810765
+        }
+      },
+      "3. Volterra-Only (No Lev)": {
+        "gaussian": {
+          "breaches": 38,
+          "rate_pct": 2.219626168224299,
+          "kupiec_p": 1.2430246604568344e-05,
+          "christoffersen_p": 7.134234274994523e-05
+        },
+        "fhs": {
+          "breaches": 22,
+          "rate_pct": 1.2850467289719625,
+          "kupiec_p": 0.25622347929309175,
+          "christoffersen_p": 0.5249123594635332
+        }
+      },
+      "4. Z-Kink Ref (2H, Raw Z)": {
+        "gaussian": {
+          "breaches": 37,
+          "rate_pct": 2.161214953271028,
+          "kupiec_p": 2.8674630188740137e-05,
+          "christoffersen_p": 0.00015816697726774948
+        },
+        "fhs": {
+          "breaches": 24,
+          "rate_pct": 1.4018691588785046,
+          "kupiec_p": 0.11510627540942481,
+          "christoffersen_p": 0.28899730890810765
+        }
+      },
+      "5. Z-Kink Fixed + Zm + Floor": {
+        "gaussian": {
+          "breaches": 35,
+          "rate_pct": 2.0443925233644857,
+          "kupiec_p": 0.0001411796994783998,
+          "christoffersen_p": 0.0007150419166759978
+        },
+        "fhs": {
+          "breaches": 25,
+          "rate_pct": 1.4602803738317758,
+          "kupiec_p": 0.0732738064916877,
+          "christoffersen_p": 0.20107887438420508
+        }
+      },
+      "6. Z-Kink Free Z0 + Zm + Floor": {
+        "gaussian": {
+          "breaches": 34,
+          "rate_pct": 1.9859813084112148,
+          "kupiec_p": 0.00030096639208600337,
+          "christoffersen_p": 0.0014558212843717858
+        },
+        "fhs": {
+          "breaches": 24,
+          "rate_pct": 1.4018691588785046,
+          "kupiec_p": 0.11510627540942481,
+          "christoffersen_p": 0.28899730890810765
+        }
+      },
+      "7. SSVI-Hyp + Zm + Floor": {
+        "gaussian": {
+          "breaches": 33,
+          "rate_pct": 1.9275700934579438,
+          "kupiec_p": 0.0006241868357706776,
+          "christoffersen_p": 0.002876408752334262
+        },
+        "fhs": {
+          "breaches": 26,
+          "rate_pct": 1.5186915887850467,
+          "kupiec_p": 0.04510355593941079,
+          "christoffersen_p": 0.1343399682935873
+        }
+      },
+      "8. Super-Param Volterra (k=20)": {
+        "gaussian": {
+          "breaches": 35,
+          "rate_pct": 2.0443925233644857,
+          "kupiec_p": 0.0001411796994783998,
+          "christoffersen_p": 0.0007150419166759978
+        },
+        "fhs": {
+          "breaches": 24,
+          "rate_pct": 1.4018691588785046,
+          "kupiec_p": 0.11510627540942481,
+          "christoffersen_p": 0.28899730890810765
+        }
+      }
+    }
+  },
+  "SP500": {
+    "models_5d": {
+      "1. Same-Loss HAR-RV": {
+        "k": 4,
+        "avg_is_r2": 63.36072033461629,
+        "full_r2": 55.746953681990696,
+        "ex2020_r2": 37.33437083313517,
+        "rmse": 6.213665245772409,
+        "qlike": -2.8708777176705045,
+        "dm_mse_vs_lhar_t": 0.632902514829106,
+        "dm_mse_vs_lhar_p": 0.5267973054585722,
+        "dm_qlk_vs_lhar_t": -1.3418900066757067,
+        "dm_qlk_vs_lhar_p": 0.179631662452286
+      },
+      "2. Same-Loss LHAR (Leverage)": {
+        "k": 7,
+        "avg_is_r2": 64.77613650477188,
+        "full_r2": 50.65343284727803,
+        "ex2020_r2": 40.89384405170865,
+        "rmse": 6.561524265042,
+        "qlike": -2.8767561693339387,
+        "dm_mse_vs_lhar_t": 0.0,
+        "dm_mse_vs_lhar_p": 1.0,
+        "dm_qlk_vs_lhar_t": 0.0,
+        "dm_qlk_vs_lhar_p": 1.0
+      },
+      "3. Volterra-Only (No Lev)": {
+        "k": 4,
+        "avg_is_r2": 61.09263738256059,
+        "full_r2": 54.02115836235387,
+        "ex2020_r2": 38.154618984976594,
+        "rmse": 6.3336677736439695,
+        "qlike": -2.8688719985800306,
+        "dm_mse_vs_lhar_t": 0.40106733909885134,
+        "dm_mse_vs_lhar_p": 0.688370546480533,
+        "dm_qlk_vs_lhar_t": -0.9718538740108452,
+        "dm_qlk_vs_lhar_p": 0.33112324968344464
+      },
+      "4. Z-Kink Ref (2H, Raw Z)": {
+        "k": 8,
+        "avg_is_r2": 67.79043617206666,
+        "full_r2": 61.269018401750344,
+        "ex2020_r2": 45.959501019765035,
+        "rmse": 5.813069538660377,
+        "qlike": -2.8850012361463064,
+        "dm_mse_vs_lhar_t": 1.3572553728876058,
+        "dm_mse_vs_lhar_p": 0.17470008190769892,
+        "dm_qlk_vs_lhar_t": 0.8759002098091714,
+        "dm_qlk_vs_lhar_p": 0.3810842854730394
+      },
+      "5. Z-Kink Fixed + Zm + Floor": {
+        "k": 9,
+        "avg_is_r2": 67.99568448425238,
+        "full_r2": 61.89159308196304,
+        "ex2020_r2": 47.46018581561818,
+        "rmse": 5.766159657100644,
+        "qlike": -2.8921789648983225,
+        "dm_mse_vs_lhar_t": 1.4499989290394306,
+        "dm_mse_vs_lhar_p": 0.14705881786880615,
+        "dm_qlk_vs_lhar_t": 1.9100933853155528,
+        "dm_qlk_vs_lhar_p": 0.056121190534826004
+      },
+      "6. Z-Kink Free Z0 + Zm + Floor": {
+        "k": 10,
+        "avg_is_r2": 68.05375159745665,
+        "full_r2": 62.01136378745271,
+        "ex2020_r2": 47.464319200066754,
+        "rmse": 5.757091310316989,
+        "qlike": -2.8921089056965346,
+        "dm_mse_vs_lhar_t": 1.494306376419127,
+        "dm_mse_vs_lhar_p": 0.13509555928483286,
+        "dm_qlk_vs_lhar_t": 1.752029386245293,
+        "dm_qlk_vs_lhar_p": 0.07976875504286296
+      },
+      "7. SSVI-Hyp + Zm + Floor": {
+        "k": 9,
+        "avg_is_r2": 68.33726395396235,
+        "full_r2": 61.20648217203216,
+        "ex2020_r2": 47.33543843784071,
+        "rmse": 5.817760625934028,
+        "qlike": -2.890554259359324,
+        "dm_mse_vs_lhar_t": 1.3817475920665192,
+        "dm_mse_vs_lhar_p": 0.16704921580765308,
+        "dm_qlk_vs_lhar_t": 1.730981756751323,
+        "dm_qlk_vs_lhar_p": 0.08345501831664248
+      },
+      "8. Super-Param Volterra (k=20)": {
+        "k": 20,
+        "avg_is_r2": 68.74500809627732,
+        "full_r2": 61.59828516788697,
+        "ex2020_r2": 46.25779178848944,
+        "rmse": 5.788307243321552,
+        "qlike": -2.8948147175530945,
+        "dm_mse_vs_lhar_t": 1.4148525638055,
+        "dm_mse_vs_lhar_p": 0.1571117286824688,
+        "dm_qlk_vs_lhar_t": 1.87597076568752,
+        "dm_qlk_vs_lhar_p": 0.060659294308616385
+      }
+    },
+    "var_1d": {
+      "1. Same-Loss HAR-RV": {
+        "gaussian": {
+          "breaches": 58,
+          "rate_pct": 3.299203640500569,
+          "kupiec_p": 1.9587755151330187e-14,
+          "christoffersen_p": 1.4385958072261434e-13
+        },
+        "fhs": {
+          "breaches": 28,
+          "rate_pct": 1.5927189988623434,
+          "kupiec_p": 0.021481541550423897,
+          "christoffersen_p": 0.07110139479031331
+        }
+      },
+      "2. Same-Loss LHAR (Leverage)": {
+        "gaussian": {
+          "breaches": 64,
+          "rate_pct": 3.6405005688282137,
+          "kupiec_p": 8.64128662450438e-18,
+          "christoffersen_p": 8.570034088964928e-17
+        },
+        "fhs": {
+          "breaches": 22,
+          "rate_pct": 1.2514220705346986,
+          "kupiec_p": 0.307919333541228,
+          "christoffersen_p": 0.5946456156625304
+        }
+      },
+      "3. Volterra-Only (No Lev)": {
+        "gaussian": {
+          "breaches": 56,
+          "rate_pct": 3.1854379977246867,
+          "kupiec_p": 2.246442933445754e-13,
+          "christoffersen_p": 1.450934742860249e-12
+        },
+        "fhs": {
+          "breaches": 29,
+          "rate_pct": 1.6496018202502845,
+          "kupiec_p": 0.012307205117734034,
+          "christoffersen_p": 0.03480028181466065
+        }
+      },
+      "4. Z-Kink Ref (2H, Raw Z)": {
+        "gaussian": {
+          "breaches": 61,
+          "rate_pct": 3.4698521046643913,
+          "kupiec_p": 4.4320551226686525e-16,
+          "christoffersen_p": 3.1045378048457175e-15
+        },
+        "fhs": {
+          "breaches": 27,
+          "rate_pct": 1.5358361774744027,
+          "kupiec_p": 0.03633897444511923,
+          "christoffersen_p": 0.11185373246842613
+        }
+      },
+      "5. Z-Kink Fixed + Zm + Floor": {
+        "gaussian": {
+          "breaches": 59,
+          "rate_pct": 3.35608646188851,
+          "kupiec_p": 5.634952612226379e-15,
+          "christoffersen_p": 4.09191601279006e-14
+        },
+        "fhs": {
+          "breaches": 24,
+          "rate_pct": 1.3651877133105803,
+          "kupiec_p": 0.14484431737501446,
+          "christoffersen_p": 0.3454656590960518
+        }
+      },
+      "6. Z-Kink Free Z0 + Zm + Floor": {
+        "gaussian": {
+          "breaches": 58,
+          "rate_pct": 3.299203640500569,
+          "kupiec_p": 1.9587755151330187e-14,
+          "christoffersen_p": 1.4432078721990572e-13
+        },
+        "fhs": {
+          "breaches": 24,
+          "rate_pct": 1.3651877133105803,
+          "kupiec_p": 0.14484431737501446,
+          "christoffersen_p": 0.3454656590960518
+        }
+      },
+      "7. SSVI-Hyp + Zm + Floor": {
+        "gaussian": {
+          "breaches": 56,
+          "rate_pct": 3.1854379977246867,
+          "kupiec_p": 2.246442933445754e-13,
+          "christoffersen_p": 1.691741824270316e-12
+        },
+        "fhs": {
+          "breaches": 26,
+          "rate_pct": 1.4789533560864618,
+          "kupiec_p": 0.059538178188395734,
+          "christoffersen_p": 0.16946627702655281
+        }
+      },
+      "8. Super-Param Volterra (k=20)": {
+        "gaussian": {
+          "breaches": 59,
+          "rate_pct": 3.35608646188851,
+          "kupiec_p": 5.634952612226379e-15,
+          "christoffersen_p": 4.09191601279006e-14
+        },
+        "fhs": {
+          "breaches": 24,
+          "rate_pct": 1.3651877133105803,
+          "kupiec_p": 0.14484431737501446,
+          "christoffersen_p": 0.3454656590960518
+        }
+      }
+    }
+  }
+}
